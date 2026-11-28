@@ -138,7 +138,7 @@ export const PROJECTS_DATA: ProjectEntry[] = [
       'The solution aims to reduce manual reconciliation efforts, identify transaction discrepancies, and provide a unified financial audit trail.',
     contribution: 'Full project development',
     achievement:
-      'Shortlisted for the Bangladesh ICT & Innovation Awards 2026 pitching round',
+      'Finalist — Bangladesh ICT & Innovation Awards 2026 (Pitching Round)',
     technologies: [],
     githubUrl: '',
     liveUrl: '',
@@ -205,24 +205,30 @@ export const ACHIEVEMENTS_DATA: AchievementEntry[] = [
     event: 'Infinity AI BuildFest 2026 — Education Domain',
     project: 'CyLink Learn',
     team: 'The Tokenizers',
+    details:
+      'Won Champion in the Education (EdTech) track at Bangladesh’s AI hackathon (organized by CloudCamp Bangladesh and BRAC University), which drew 3,500+ registered participants and 208 selected finalist teams (1,000+ builders).',
+  },
+  {
+    distinction: 'Finalist',
+    event: 'Bangladesh ICT & Innovation Awards 2026',
+    project: 'TraceID Link',
+    details:
+      'Named Finalist for the pitching round, selected from a pool of 450+ applications alongside 130+ shortlisted innovators.',
   },
   {
     distinction: 'Winner',
     event: 'Build With AI Hack Days @ DIU',
     project: 'CalenAI',
+    details:
+      'Awarded Winner for building a natural-language scheduling assistant integrated with Google Calendar.',
   },
   {
     distinction: 'Winner',
     event: 'ITM Web Application Project Demonstration',
     project: 'DIU Transport',
     team: 'Marshmallow',
-  },
-  {
-    distinction: 'Finalist / Shortlisted',
-    event: 'Bangladesh ICT & Innovation Awards 2026',
-    project: 'TraceID Link',
     details:
-      'Selected for the pitching round from a pool of 450+ applications, with 130+ shortlisted innovators.',
+      'Recognized as Winner for full-stack student transportation management built for university commuting needs.',
   },
   {
     distinction: '4th Place',

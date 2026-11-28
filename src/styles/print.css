@@ -12,7 +12,7 @@
   html,
   body {
     background: #ffffff !important;
-    color: #0f172a !important;
+    color: #1c1917 !important;
     font-size: 10.5pt !important;
     line-height: 1.42 !important;
     -webkit-print-color-adjust: exact;
@@ -30,7 +30,7 @@
     margin: 0 !important;
     padding: 0 !important;
     background: #ffffff !important;
-    color: #0f172a !important;
+    color: #1c1917 !important;
   }
 
   .cv-section {
@@ -42,7 +42,7 @@
   }
 
   a {
-    color: #0f172a !important;
+    color: #1c1917 !important;
     text-decoration: none !important;
   }
 }

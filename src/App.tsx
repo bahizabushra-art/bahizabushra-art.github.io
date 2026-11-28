@@ -3,8 +3,9 @@ import { ProjectEntry } from './data/portfolio';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './sections/HeroSection';
 import { AboutSection } from './sections/AboutSection';
-import { SkillsSection } from './sections/SkillsSection';
+import { EducationSection } from './sections/EducationSection';
 import { ProjectsSection } from './sections/ProjectsSection';
+import { SkillsSection } from './sections/SkillsSection';
 import { AchievementsSection } from './sections/AchievementsSection';
 import { ExperienceSection } from './sections/ExperienceSection';
 import { ContactSection } from './sections/ContactSection';
@@ -19,12 +20,13 @@ export default function App() {
 
   return (
     <>
-      <div className="web-app-shell min-h-screen flex flex-col bg-[#FAF9F6] text-slate-900">
+      <div className="web-app-shell min-h-screen flex flex-col bg-[#FAF9F6] text-stone-900">
         <Navbar onOpenCV={() => setIsCVOpen(true)} />
 
         <main className="flex-1">
           <HeroSection onOpenCV={() => setIsCVOpen(true)} />
           <AboutSection />
+          <EducationSection />
           <ProjectsSection onSelectProject={setSelectedProject} />
           <SkillsSection />
           <AchievementsSection />
