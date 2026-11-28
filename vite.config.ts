@@ -6,8 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    // Root base path for GitHub Pages user site (https://bahizabushra-art.github.io)
-    base: '/',
+    // Relative base path works on both root (username.github.io) and project subpath (username.github.io/repo-name/)
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
